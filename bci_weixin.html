@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>白天给AI投毒，晚上蒸馏老板：2026打工人的最后一场"战争"</title>
+</head>
+<body style="margin:0;padding:0;background:#fafaf8;font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif;color:#1a1a1a;line-height:1.85;font-size:15px;">
+
+<!-- 复制按钮 -->
+<button id="copyBtn" style="position:fixed;top:16px;right:16px;padding:10px 20px;background:#1a1a1a;color:#fff;border:none;border-radius:6px;cursor:pointer;font-size:14px;z-index:9999;box-shadow:0 2px 8px rgba(0,0,0,0.15);">一键复制到公众号</button>
+
+<script>
+document.getElementById('copyBtn').addEventListener('click', async function() {
+  var articleContent = document.getElementById('article-content').innerHTML;
+  var footerContent = document.getElementById('footer-content') ? document.getElementById('footer-content').innerHTML : '';
+  var fullContent = articleContent + footerContent;
+  var htmlBlob = new Blob([fullContent], { type: 'text/html' });
+  var textBlob = new Blob([fullContent], { type: 'text/plain' });
+  var items = [new ClipboardItem({
+    'text/html': htmlBlob,
+    'text/plain': textBlob
+  })];
+  await navigator.clipboard.write(items);
+  this.textContent = '✅ 已复制！';
+  this.style.background = '#2e7d32';
+  setTimeout(() => {
+    this.textContent = '一键复制到公众号';
+    this.style.background = '#1a1a1a';
+  }, 2000);
+});
+</script>
+
+<!-- ════════════════════════════════════
+     HEADER：文章标题区
+     ════════════════════════════════════ -->
+<div style="background:#1a1a1a;color:#fff;padding:48px 32px 40px;text-align:center;">
+  <p style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#999;margin:0 0 14px 0;">远的学习圈 · 认知显微镜</p>
+  <h1 style="font-size:28px;font-weight:700;letter-spacing:-0.3px;margin:0 0 12px 0;color:#fff;line-height:1.4;">白天给AI投毒，晚上蒸馏老板</h1>
+  <p style="color:#bbb;font-size:14px;margin:0 auto;max-width:500px;line-height:1.7;">为什么44%的年轻人，正在用AI系统性地对抗AI</p>
+  <table style="border-collapse:collapse;margin:20px auto 0;" cellspacing="0" cellpadding="0">
+    <tr>
+      <td style="padding:0 4px;"><span style="display:inline-block;padding:3px 12px;border-radius:20px;border:1px solid rgba(255,255,255,0.2);color:#ccc;font-size:12px;">AI职场</span></td>
+      <td style="padding:0 4px;"><span style="display:inline-block;padding:3px 12px;border-radius:20px;border:1px solid rgba(255,255,255,0.2);color:#ccc;font-size:12px;">Z世代</span></td>
+      <td style="padding:0 4px;"><span style="display:inline-block;padding:3px 12px;border-radius:20px;border:1px solid rgba(255,255,255,0.2);color:#ccc;font-size:12px;">人机博弈</span></td>
+    </tr>
+  </table>
+</div>
+
+<!-- ════════════════════════════════════
+     BODY：文章正文区
+     ════════════════════════════════════ -->
+<div id="article-content" style="max-width:720px;margin:0 auto;padding:40px 24px 60px;">
+
+  <!-- ── Hook ── -->
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">我们通常认为，Z世代是拥抱AI最积极的一代。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">他们是数字原住民，成长于智能手机和社交媒体的环境里，AI对他们来说应该是顺理成章的工具。但最新数据打脸了。Gallup与沃尔顿家族基金会和GSV Ventures在2026年2到3月联合做了一项调查，样本覆盖2400名18到30岁的美国年轻人。结果发现：对AI感到兴奋的Z世代比例，从一年前的36%暴跌到了22%，直接掉了14个百分点。与此同时，愤怒感从22%跳升到31%，焦虑感维持在40%的高位不动。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">这是好消息。坏消息还在后面。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">Writer与Workplace Intelligence同期发布的报告发现了一个更触目惊心的数字：每两个Z世代员工里，就有一个在以某种方式蓄意破坏公司的AI战略。不是因为他们不会用AI，恰恰相反，是因为他们太会用AI了——所以他们知道这东西对自己意味着什么。</p>
+
+  <!-- ── 数据引用块（红色左边框）── -->
+  <div style="background:#fdf4f3;border-left:4px solid #c0392b;border-radius:0 6px 6px 0;padding:16px 20px;margin:8px 0 24px;">
+    <p style="margin:0;font-size:14px;color:#444;line-height:1.8;"><strong>Gallup × 沃尔顿家族基金会 × GSV Ventures，2026年2-3月，n=2400</strong></p>
+    <p style="margin:8px 0 0;font-size:14px;color:#444;line-height:1.8;">对AI感到兴奋的Z世代：36% → 22%（-14个百分点）</p>
+    <p style="margin:4px 0 0;font-size:14px;color:#444;line-height:1.8;">对AI感到愤怒的Z世代：22% → 31%</p>
+    <p style="margin:4px 0 0;font-size:14px;color:#444;line-height:1.8;">认为AI职场风险大于收益：37% → 48%</p>
+    <p style="margin:4px 0 0;font-size:14px;color:#444;line-height:1.8;">认为依赖AI会让学习更困难：80%</p>
+  </div>
+
+  <!-- ── 来源交代 ── -->
+  <p style="margin:0 0 24px;font-size:15px;color:#1a1a1a;line-height:1.85;">我们今天要说的是36氪本周的一篇深度报道《白天给AI投毒，晚上蒸馏老板》，作者姚桐，综合了Writer与Workplace Intelligence的报告、Gallup的调查，以及2026年春天在中国科技圈悄然爆发的一个开源运动。这三个来源叠加在一起，呈现了一幅非常有意思的图景：不是技术恐惧，不是信息鸿沟，而是职场权力结构的深层撕裂。</p>
+
+  <!-- ── 核心结论框（深色背景）── -->
+  <div style="background:#1a1a1a;color:#fff;padding:28px 24px;border-radius:12px;margin:32px 0;">
+    <p style="margin:0;font-size:17px;font-weight:600;line-height:1.85;">44%的Z世代员工在蓄意破坏公司的AI战略。他们太会用AI了，所以知道这东西对自己意味着什么——而这，恰恰是公司最不想看到的。</p>
+  </div>
+
+  <!-- ── 小节一 ── -->
+  <h3 style="margin:32px 0 16px;font-size:20px;font-weight:700;color:#1a1a1a;">01 / 愤怒的自由落体</h3>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">首先要把这个情绪数据说清楚，因为它不是"年轻人不喜欢新技术"这么简单。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">Gallup的高级教育研究员Zach Hrynowski在报告里说了一句话，我觉得是整篇文章最重要的一句：「Z世代并没有在拒绝AI，他们只是在重新评估AI在自己生活中的角色。」</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">重新评估。这是一个很克制的说法。换一种更直白的表达：他们发现AI并没有兑现当初那个"让工作更轻松"的承诺。更准确地说，他们发现AI的受益者不是他们。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">我们来拆解一下这个逻辑。公司引入AI，目的是什么？提高效率，减少人力成本，优化决策流程。这三个目的，从管理层视角看都是合理的，但从执行层的视角看，它们有一个共同的隐含结论：你的岗位，可能变得不那么必要了。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">现在问题是，Z世代对这件事的感知比任何一代都更敏锐。他们成长于社交媒体的语境里——Facebook、Instagram这些平台，早就示范过什么叫"平台拿走价值，用户拿到便利"的交易。他们知道什么是先免费后收费的套路。所以当公司说"大家来用AI吧"，他们的第一反应不是"太好了"，而是"又要来收割我们了"。</p>
+
+  <!-- ── 数据块（蓝色左边框）── -->
+  <div style="background:#eef4fa;border-left:4px solid #2c5f8a;border-radius:0 6px 6px 0;padding:16px 20px;margin:8px 0 20px;">
+    <p style="margin:0;font-size:14px;color:#444;line-height:1.8;">83.3%使用AI辅助写作的学生，无法准确回忆自己写过什么。这个数字背后不是"记忆问题"，是一个"能力问题"：你写了一句话，但你记不住这句话是怎么来的——说明这句话的思考过程不归你所有，而是归AI所有。</p>
+    <p style="margin:8px 0 0;font-size:12px;color:#999;">—— Writer × Workplace Intelligence 报告，2026年</p>
+  </div>
+
+  <p style="margin:0 0 24px;font-size:15px;color:#1a1a1a;line-height:1.85;">这个担忧，40%的成年人也有。但Z世代的比例是80%，是成年人的两倍。为什么？因为他们的人生才刚刚开始。如果从第一天工作就用AI武装自己，那等到四五十岁的时候，你的认知能力还剩多少是你自己的？</p>
+  <p style="margin:0 0 24px;font-size:15px;color:#1a1a1a;line-height:1.85;">这是愤怒的第一个来源：AI在缩短我的能力的保质期。</p>
+
+  <!-- ── 小节二 ── -->
+  <h3 style="margin:32px 0 16px;font-size:20px;font-weight:700;color:#1a1a1a;">02 / 具体的反制手段</h3>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">光愤怒是不够的。这一代人在行动。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">Writer的报告记录了几种已经成型的"反制手段"，按烈度从低到高说。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;"><strong>第一种：绕道而行。</strong>公司批准了一套AI工具链，规定大家用这个。但我就是不用，转而偷偷找一个公司不知道的第三方AI工具。原因很简单——公司监控的是"你用没用AI"，而不是"你用AI做了什么"。只要我用的工具不在白名单里，我的使用痕迹就不会被公司审计。这种行为在公司员工里的比例高得惊人：67%的公司出现过因员工使用未批准AI工具导致的数据泄露或安全事件。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;"><strong>第二种：投毒。</strong>故意把错误的数据、误导性的信息喂给公司的AI系统。你不是要用数据训练你的AI吗？那我就给你喂垃圾。具体手段包括：明知质量低劣还照搬AI生成的文案，等着看项目翻车；在绩效评估里刻意让AI的表现看起来比实际更差。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;"><strong>第三种：蒸馏老板。</strong>这个词接下来会反复出现，所以我先解释一下它的含义。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">蒸馏（Distillation），本来是机器学习里的一个概念：大模型把"知识"压缩进一个小模型里，保留核心能力，去掉冗余。现在这个词被借用到了人的身上——用AI把一个人的心智模型、决策风格和表达方式提取出来，产出一个"AI版的他"。</p>
+
+  <!-- ── 引用块（橙色左边框）── -->
+  <div style="background:#fff;border-left:4px solid #f59e0b;padding:20px;margin:24px 0;border-radius:0 8px 8px 0;">
+    <p style="margin:0;line-height:1.85;color:#333;">2026年3月底，一个叫"同事.skill"的项目在程序员圈子里悄然流行。它的slogan很有意思："将冰冷的离别化为温暖的Skill，欢迎加入赛博永生。"</p>
+    <p style="margin:12px 0 0;font-size:12px;color:#999;">—— 同事.skill，2026年3月</p>
+  </div>
+
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">然后这个概念迅速升级。2026年4月初，一个叫"花叔v"的B站UP主发布了一个叫"女娲.skill"的开源项目 [4]，GitHub一周之内冲了8000颗星。它的原理很直接：你输入一个人的名字，系统会调动6个并行的AI Agent，从40多个信息源采集这个人的资料——著作、演讲、访谈、播客、推文、论战记录——然后提取出这个人心智模型、决策启发式和表达DNA，产出一份SKILL.md文件，可以直接在Claude Code这类AI编程工具里安装使用。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">官方蒸馏了乔布斯、马斯克、芒格、费曼、Naval、塔勒布。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">然后就有人开始蒸馏自己的前任、导师、老板。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;"><strong>蒸馏老板的操作流程很具体：</strong>收集老板在工作群里的发言，写过的长邮件，审批时的修改痕迹，周会和All Hands会议的发言记录，以及他在朋友圈转发过的文章——约半小时后，产出文件，包含：他看问题的基本框架，做判断的默认规则，偏好什么样的表达方式，以及他何时会说好、何时会否决。</p>
+  <p style="margin:0 0 24px;font-size:15px;color:#1a1a1a;line-height:1.85;"><strong>应用场景更是直接：</strong>写方案之前先让「蒸馏版老板」过一遍，预判他会在哪些地方挑毛病；准备汇报之前跟他的AI分身先演练一遍，测试哪些内容能打动他。</p>
+
+  <!-- ── 小节三 ── -->
+  <h3 style="margin:32px 0 16px;font-size:20px;font-weight:700;color:#1a1a1a;">03 / 双输困局</h3>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">说了这么多反制手段，我们来回答一个更根本的问题：为什么会走到这一步？</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">Writer报告里有一组数据，把这个问题的答案说得很清楚。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;"><strong>管理层层面：</strong>64%的高管每天使用AI超过2小时，这是最积极的AI用户群体。但与此同时，54%的高管承认，公司的AI转型战略"正在撕裂公司"。75%的管理层认为公司的AI战略是"表演性质"的——表面上在推进，实际上没有赢得员工真正的支持。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;"><strong>员工层面：</strong>44%的Z世代在故意使绊子，30%的职场人（所有年龄段）有类似行为。高管层面有76%将员工这种破坏行为视为"严重威胁"。</p>
+
+  <!-- ── 数据块 ── -->
+  <div style="background:#eef4fa;border-left:4px solid #2c5f8a;border-radius:0 6px 6px 0;padding:16px 20px;margin:8px 0 20px;">
+    <p style="margin:0;font-size:14px;color:#444;line-height:1.8;">高管：64%每天用AI超2小时，但54%承认AI转型在撕裂公司，75%承认战略是"表演性质"</p>
+    <p style="margin:6px 0 0;font-size:14px;color:#444;line-height:1.8;">员工：44% Z世代故意破坏AI战略，67%公司曾因未批准AI工具出现安全事故</p>
+    <p style="margin:6px 0 0;font-size:12px;color:#999;">—— Writer × Workplace Intelligence 报告，2026年</p>
+  </div>
+
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">这是一个教科书级别的双输困局。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">高管要推进AI，因为他们的KPI里有数字化转型指标，有效率提升目标，有竞争对手的压力。员工在抵抗AI，因为他们的KPI里没有"配合AI转型"这一项，他们只有"保住自己的岗位"这一项。这两套激励结构，本来就是矛盾的。AI只是把这个矛盾放大并加速了。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">你用AI，可能被AI取代。你不用AI，一定被用AI的人取代。你配合公司的AI战略，可能在为自己挖掘墓穴。你抵制这个战略，只会加速自己的出局。</p>
+
+  <!-- ── 引用块 ── -->
+  <div style="background:#fff;border-left:4px solid #f59e0b;padding:20px;margin:24px 0;border-radius:0 8px 8px 0;">
+    <p style="margin:0;line-height:1.85;color:#333;font-size:15px;"><strong>没有人真的反对一个好用的工具。人们反对的是在没有被咨询、没有被尊重、没有被保护的情况下，被要求交出自己工作的控制权。</strong></p>
+    <p style="margin:12px 0 0;font-size:12px;color:#999;">—— May Habib，Writer CEO</p>
+  </div>
+
+  <p style="margin:0 0 24px;font-size:15px;color:#1a1a1a;line-height:1.85;">技术不是问题。问题是技术被谁控制，为了谁的利益，以什么方式部署。</p>
+
+  <!-- ── 小节四 ── -->
+  <h3 style="margin:32px 0 16px;font-size:20px;font-weight:700;color:#1a1a1a;">04 / 元悖论</h3>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">这是我认为整件事最精彩、也最让人脊背发凉的部分。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">蒸馏老板，表面上是打工人的胜利。但实际上，这是AI系统吞噬人类决策过程的一个最彻底的案例。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">你在蒸馏老板的过程中，所有输入的数据——他的发言、他的决策、他的偏好——都会被AI系统处理和存储。而这个处理和存储的过程，恰恰是下一代AI训练数据的一部分。换句话说：</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;"><strong>你的反抗，也会被蒸馏。</strong></p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">下一代AI系统的训练集里，将包含你是如何抵抗它的。它会学会识别这种抵抗模式，然后设计出更精准的应对策略。你越努力反抗，你给AI提供的数据就越丰富，AI就越懂得如何在你不察觉的情况下绕过你的抵抗。</p>
+  <p style="margin:0 0 18px;font-size:15px;color:#1a1a1a;line-height:1.85;">这是技术哲学里常说的"监控悖论"的AI版本：监控不是为了阻止你，而是为了更好地管理你。而管理你的前提，是先理解你。</p>
+
+  <!-- ── 订阅锚点模块 ── -->
+  <div style="background:#f5f5f7;border-left:3px solid #1a1a1a;padding:16px 20px;margin:32px 0;border-radius:0 8px 8px 0;">
+    <p style="margin:0 0 8px;font-size:14px;color:#333;line-height:1.7;">
+      这类分析每周更新。
+    </p>
+    <p style="margin:0;font-size:14px;color:#333;line-height:1.7;">
+      如果你觉得这个角度有价值，扫码关注「远的学习圈」，
+      每周一篇，带你看透AI和认知科学背后的机制。
+    </p>
+  </div>
+
+  <!-- ── 我的评论 ── -->
+  <div style="border-left:3px solid #c0392b;padding:0 0 0 16px;margin:32px 0 24px;">
+    <p style="margin:0 0 8px;font-size:12px;font-weight:700;color:#c0392b;letter-spacing:2px;text-transform:uppercase;">我的评论</p>
+    <p style="margin:0 0 18px;font-size:15px;color:#333;line-height:1.85;">写到这里，我一直在描述一个外部现象。但我真正想说的，其实是关于你自己的事。</p>
+    <p style="margin:0 0 18px;font-size:15px;color:#333;line-height:1.85;">你有没有想过这个问题：当你蒸馏一个人的时候，你到底在蒸馏什么？</p>
+    <p style="margin:0 0 18px;font-size:15px;color:#333;line-height:1.85;">不是他的技能。他的技能你可以观察和学习，不需要用AI。不是他的知识。他的知识你可以查资料，不需要用AI。</p>
+    <p style="margin:0 0 18px;font-size:15px;color:#333;line-height:1.85;">你蒸馏的，是他的<strong>判断框架</strong>——什么情况下他会说yes，什么情况下他会摇头，什么事情对他来说是重要的，什么事情他可以妥协。</p>
+    <p style="margin:0 0 18px;font-size:15px;color:#333;line-height:1.85;">而这个框架，恰恰是你在现实职场里最稀缺的东西。因为没人会把这个框架主动告诉你。你只能通过漫长的观察、试错和失败，慢慢拼凑出来。</p>
+    <p style="margin:0 0 18px;font-size:15px;color:#333;line-height:1.85;">所以"蒸馏老板"这件事，本质上是一个极度务实的行为。它不浪漫，甚至有点悲哀——悲哀之处在于，它说明职场里的权力结构已经到了这种程度：下属需要用一个AI工具才能预判上司的反应。</p>
+    <p style="margin:0 0 18px;font-size:15px;color:#333;line-height:1.85;">我唯一想补充的是：蒸馏完了，然后呢？</p>
+    <p style="margin:0 0 18px;font-size:15px;color:#333;line-height:1.85;">如果答案是后者，那蒸馏老板就是一次性的生存工具——帮助你度过这一关，但不会改变你在这套权力体系里的位置。如果答案是前者，你其实是在用AI固化一套你并不认同的决策体系，让自己成为它的一部分。</p>
+    <p style="margin:0;font-size:15px;color:#333;line-height:1.85;">这是蒸馏悖论的另一面。你以为你在反抗，其实你在复制。</p>
+  </div>
+
+  <!-- ── 由此得到（黑色格言框）── -->
+  <div style="background:#1a1a1a;color:#fff;border-radius:8px;padding:28px 28px 24px;margin:32px 0 16px;">
+    <p style="margin:0 0 16px;font-size:13px;font-weight:700;color:#fff;letter-spacing:3px;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,0.15);padding-bottom:12px;">由此得到</p>
+    <p style="margin:0 0 12px;font-size:15px;color:#e8e6e0;line-height:1.8;">· 职场AI战争的核心不是技术，是激励结构的矛盾：谁受益，谁承担风险</p>
+    <p style="margin:0 0 12px;font-size:15px;color:#e8e6e0;line-height:1.8;">· 蒸馏的本质是压缩判断框架：值钱的不是知识，而是决策模型</p>
+    <p style="margin:0 0 12px;font-size:15px;color:#e8e6e0;line-height:1.8;">· 你的反抗行为，正在成为下一代AI的训练语料</p>
+    <p style="margin:0;font-size:15px;color:#e8e6e0;line-height:1.8;">· 先搞清楚规则是谁定的，再决定要不要在这套规则里赢</p>
+  </div>
+
+</div>
+
+<!-- ════════════════════════════════════
+     FOOTER（公众号关注卡片）
+     ════════════════════════════════════ -->
+<div id="footer-content">
+<section style="background:#f5f5f7;border-radius:12px;padding:24px;text-align:center;margin:0 auto 40px;max-width:720px;">
+  <p style="margin:0;font-size:15px;color:#1a1a1a;line-height:1.8;">
+    读完这篇，你对AI的理解已经比99%的人更深了一层。把这篇文章转发给你觉得同样聪明的人。
+  </p>
+  <p style="margin:0 0 16px;font-size:14px;color:#1a1a1a;line-height:1.8;">
+    <strong>扫码关注「远的学习圈」，每周一篇认知升级。</strong>
+  </p>
+  <section style="text-align:center;" nodeleaf="">
+    <img data-src="https://mmbiz.qpic.cn/mmbiz_jpg/uchEQibLGnsggG7CdL9ZphAuajRYZwDjz5OqOIeEsvyBgdJR4GputibpSkRRX3x48dZoa9adOpiatdtQRUia4SD9ZFMnicVYwVGHXBRlcrVIuq04/640?wx_fmt=jpeg&amp;from=appmsg" class="rich_pages wxw-img" data-ratio="1" data-s="300,640" data-type="jpeg" data-w="430" style="width:164px;height:164px;" type="block" data-imgfileid="100000207" data-imgqrcoded="1" data-aistatus="1" src="https://mmbiz.qpic.cn/mmbiz_jpg/uchEQibLGnsggG7CdL9ZphAuajRYZwDjz5OqOIeEsvyBgdJR4GputibpSkRRX3x48dZoa9adOpiatdtQRUia4SD9ZFMnicVYwVGHXBRlcrVIuq04/640?wx_fmt=jpeg&amp;from=appmsg">
+  </section>
+</section>
+</div>
+
+<!-- 辅助信息 -->
+<div style="text-align:center;padding:0 24px 32px;font-size:12px;color:#bbb;background:#fafaf8;">
+  <p style="margin:0;">远的学习圈 · 认知显微镜 · 2026年4月</p>
+</div>
+
+<!-- 使用说明提示 -->
+<div style="position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#1a1a1a;color:#fff;padding:12px 20px;border-radius:8px;font-size:13px;box-shadow:0 4px 12px rgba(0,0,0,0.15);z-index:9999;">
+  💡 点击右上角按钮，一键复制到公众号编辑器
+</div>
+
+</body>
+</html>
